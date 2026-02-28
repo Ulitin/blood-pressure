@@ -1,0 +1,3 @@
+# Run on PC: pip install -r requirements.txt
+# Android build uses buildozer.spec requirements
+kivy>=2.2.0
