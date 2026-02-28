@@ -2,9 +2,9 @@
 
 Android app built with **Kivy** (Python). All UI and logic are in Python; you build an APK with **Buildozer** on Linux or in WSL/macOS.
 
-## Run on PC (test without Android)
+## Run on Windows (test without Android)
 
-```bash
+```Power-Shell
 Set-ExecutionPolicy Unrestricted -Scope Process
 cd c:\Users\Alex\Documents\blode_presser
 python -m venv venv
